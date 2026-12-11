@@ -1,7 +1,7 @@
 # mooy-mail-assets
 
 Openbare afbeeldingen voor de e-mails van MOOY.FLOWERS (Resend Marketing).
-Resend host zelf geen afbeeldingen. Daarom staan ze hier en worden ze via GitHub Pages geladen.
+Resend host zelf geen afbeeldingen. Daarom staan ze hier en worden ze rechtstreeks uit deze openbare repo geladen.
 
 **Alles in deze repo is openbaar.** Zet hier alleen beeldmateriaal dat in mails mag verschijnen:
 geen klantgegevens, prijslijsten, PDF's met interne informatie of wachtwoorden.
@@ -16,4 +16,4 @@ geen klantgegevens, prijslijsten, PDF's met interne informatie of wachtwoorden.
 - Vervang of verwijder nooit een bestand dat al in een verzonden mail staat; voeg een nieuwe naam toe.
 
 ## Adres in een mail
-`https://dyso1979.github.io/mooy-mail-assets/<pad>` (bijvoorbeeld `.../logo/mooy-logo-wit.png`)
+`https://raw.githubusercontent.com/DYSO1979/mooy-mail-assets/main/<pad>` (bijvoorbeeld `.../logo/mooy-logo-wit.png`)
